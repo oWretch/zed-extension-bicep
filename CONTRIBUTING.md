@@ -6,7 +6,7 @@ Thanks for your interest in contributing to the Bicep extension for Zed!
 
 - **Rust** toolchain: install via [rustup](https://rustup.rs/)
 - **WASM target**: `rustup target add wasm32-wasip2`
-- **Node.js** (22+): for semantic-release tooling
+- **Node.js** (26.13.0 or later): for semantic-release tooling
 - **pre-commit**: `pip install pre-commit` or `brew install pre-commit`
 
 ## Getting Started
