@@ -22,7 +22,7 @@
     "clean": "cargo clean && rm -rf node_modules"
   },
   "devDependencies": {
-    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/exec": "^8.0.0",
     "@semantic-release/git": "^12.0.0",
     "@semantic-release/github": "^13.0.0",
